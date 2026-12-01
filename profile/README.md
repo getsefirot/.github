@@ -1,5 +1,5 @@
 ![Sefirot](https://raw.githubusercontent.com/getsefirot/.github/main/sefirot-logo.png)
 
-**Sefirot** is an open-source organization building tools for developers who use AI agents to write and review code.
+**Sefirot** is an open-source team building tools for developers who want to shape how AI agents work together. We take our name from the Tree of the Sefirot. Each branch of our ecosystem serves a distinct role. Developers can combine, replace, or extend those tools to fit the way they work.
 
-Our core project, **Sefira**, is a modular agent harness written in Rust. It connects models to tools for editing files and running tests. We’re designing it so developers can use their existing AI subscriptions, choose which tools each agent can use, and decide when a change needs human review.
+We envision a scheduler that hands tasks to agents, a desktop workspace where people review the results, and a voice interface for guiding the next step. **Sefira** is the Rust runtime we’re building at the root of that ecosystem to connect agents to their tools.
